@@ -42,7 +42,7 @@ jobs:
               owner,
               repo,
               title: 'Lab 1: Create Your AI Assistant Profile',
-              body: `## Welcome to Week 1, Lab 1! 👋
+              body: `## Welcome to Week 1, Lab 2! 👋
 
             Follow these two steps right here in your browser:
 

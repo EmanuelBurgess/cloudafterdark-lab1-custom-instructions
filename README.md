@@ -21,7 +21,7 @@ GitHub Actions will automatically guide you step by step inside **Issue #1** and
 *(Tip: Right-click either button → **Open link in new tab**, or middle-click, to keep these instructions open.)*
 
 
-![Lab 1 Workflow: Launch, Build & Test, Push & Verify](assets/lab1-workflow.png)
+![Lab 1 Workflow: Launch, Build & Test, Push & Verify](assets/lab2-workflow.png)
 
 ![Setting up your lab... wait ~20–30 seconds](assets/setting-up-lab.svg)
 

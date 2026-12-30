@@ -1,4 +1,4 @@
-# Lab 1: Custom Instructions (Cloud After Dark)
+# Lab 2: Custom Instructions (Cloud After Dark)
 
 Welcome to **Week 1: AI Foundations**! In this hands-on, interactive GitHub lab, you'll build your own AI Assistant Profile using the **4 Building Blocks of a Great Prompt** (Role, Context, Constraints, and Output Format).
 

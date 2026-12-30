@@ -78,7 +78,14 @@ jobs:
             </details>
 
             ### Step 2: Create \`results.md\`
-            Paste your instructions into **Gemini** (or your preferred LLM) and test the same prompt at **low temperature (\`0.1\`)** vs. **high temperature (\`1.0\`)**, then save your comparison notes in a new file called \`results.md\`.
+            Paste your instructions into an LLM and run the **exact same prompt** twice to see how model controls change the output. Pick **whichever option works best for you**:
+
+            * **Option A — Google AI Studio (Recommended, free, no API key needed):**
+              Go to [aistudio.google.com](https://aistudio.google.com) with a personal Google account and run your prompt at **Temperature \`0.1\`** vs. **Temperature \`1.0\`**.
+            * **Option B — Gemini Web App (No AI Studio required):**
+              Go to [gemini.google.com](https://gemini.google.com) and run your prompt twice using two different modes (e.g., **Fast/Standard** vs. **Thinking**) — *or* add a line telling it *"be strictly literal and concise"* vs. *"be creative and brainstorm freely."*
+
+            Save your comparison notes (which option you picked, what changed, and which output you preferred) in a new file called \`results.md\` and commit it to \`main\`.
 
             Every time you commit, I will automatically check your work and post feedback right here! 🚀`
             });

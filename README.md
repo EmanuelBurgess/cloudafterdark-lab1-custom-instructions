@@ -6,14 +6,14 @@ GitHub Actions will automatically guide you step by step inside **Issue #1** and
 
 [![Start Lab](https://img.shields.io/badge/Start_Lab-Use_This_Template-025A9C?style=for-the-badge&logo=github)](https://github.com/cloudafterdark/lab1-custom-instructions/generate)
 
+
 *(Tip: Right-click either button → **Open link in new tab**, or middle-click, to keep these instructions open.)*
 
 ![Setting up your lab... wait ~20–30 seconds](assets/setting-up-lab.svg)
 
-[![Open Issues](https://img.shields.io/badge/Open_Issues-Issue_%231-F97316?style=for-the-badge&logo=github)](../../issues)
-
 ![Lab 1 Workflow: Launch, Build & Test, Push & Verify](assets/lab1-workflow.png)
 
+[![Open Issues](https://img.shields.io/badge/Open_Issues-Issue_%231-F97316?style=for-the-badge&logo=github)](../../issues)
 ---
 
 ## How This Lab Works
@@ -38,7 +38,7 @@ No local Python, Git, or terminal setup is required. Everything runs right in yo
   * **Context:** Background, audience, and goals
   * **Constraints:** Guardrails and what to avoid
   * **Output Format:** How you want responses structured
-* **`results.md`** — A quick comparison testing the same prompt at **low temperature (`0.1`)** vs. **high temperature (`1.0`)**.
+* **`results.md`** — A quick comparison testing the same prompt in **Google AI Studio** (Temperature `0.1` vs. `1.0`, free, no API key needed) **or** in the **Gemini web app** (Fast vs. Thinking / literal vs. creative).
 
 ---
 

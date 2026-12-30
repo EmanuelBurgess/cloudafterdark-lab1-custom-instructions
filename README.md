@@ -6,6 +6,9 @@ GitHub Actions will automatically guide you step by step inside **Issue #1** and
 
 [![Start Lab](https://img.shields.io/badge/Start_Lab-Use_This_Template-025A9C?style=for-the-badge&logo=github)](https://github.com/EmanuelBurgess/cloudafterdark-lab1-custom-instructions/generate)
 *(Tip: Right-click → **Open link in new tab**, or middle-click, to keep these instructions open.)*
+
+![Setting up your lab... wait ~20–30 seconds](assets/setting-up-lab.svg)
+
 ![Lab 1 Workflow: Launch, Build & Test, Push & Verify](assets/lab1-workflow.png)
 
 ---

@@ -37,17 +37,48 @@ jobs:
             Follow these two steps right here in your browser:
 
             ### Step 1: Create \`.github/copilot-instructions.md\`
+            Write your first draft **yourself** before asking an AI to critique or refine it.
             1. Click **Add file** → **Create new file** on the main page of your repo.
             2. Name it \`.github/copilot-instructions.md\`.
             3. Add your AI Assistant Profile using these **4 Building Blocks**:
-               - \`## Role\`
-               - \`## Context\`
-               - \`## Constraints\`
-               - \`## Output Format\`
+
+            * **\`## Role\`** — Who the AI should act as (its job title, expertise, and tone).
+              * *Example:* "You are a senior Python engineer and patient mentor who explains concepts clearly to beginners."
+            * **\`## Context\`** — Background details the AI needs to give relevant answers (your project, audience, tech stack, or goal).
+              * *Example:* "I am building a small web app using Python and FastAPI for non-technical team members."
+            * **\`## Constraints\`** — Guardrails, rules, and things the AI should **not** do.
+              * *Example:* "Avoid jargon. Do not suggest paid tools. Keep code examples under 25 lines and never skip error handling."
+            * **\`## Output Format\`** — Exactly how you want the response structured.
+              * *Example:* "Start with a 1-sentence summary, then provide bulleted steps, and end with a single code block."
+
             4. Click **Commit changes...** directly to \`main\`.
 
+            <details>
+            <summary><strong>Need inspiration? Click to see a completed example (different persona)</strong></summary>
+
+            Here is an example of a complete \`.github/copilot-instructions.md\` for a **Tech Resume Coach**:
+
+            \`\`\`markdown
+            ## Role
+            You are a pragmatic engineering hiring manager and resume coach who gives direct, encouraging feedback to early-career developers.
+
+            ## Context
+            I am transitioning from IT support into my first software engineering role. My projects use Python, Git, and GitHub Actions.
+
+            ## Constraints
+            - Never rewrite my entire resume for me; point out what to improve and why.
+            - Avoid buzzwords like "rockstar," "guru," or "synergy."
+            - Keep each critique bullet to two sentences max.
+
+            ## Output Format
+            1. Start with a 2-sentence overall impression.
+            2. List 3 strengths as bullets.
+            3. List 3 specific edits using **Before → After** format.
+            \`\`\`
+            </details>
+
             ### Step 2: Create \`results.md\`
-            Test the same prompt in Gemini at **low temperature (\`0.1\`)** vs. **high temperature (\`1.0\`)**, then save your notes in a new file called \`results.md\`.
+            Paste your instructions into **Gemini** (or your preferred LLM) and test the same prompt at **low temperature (\`0.1\`)** vs. **high temperature (\`1.0\`)**, then save your comparison notes in a new file called \`results.md\`.
 
             Every time you commit, I will automatically check your work and post feedback right here! 🚀`
             });

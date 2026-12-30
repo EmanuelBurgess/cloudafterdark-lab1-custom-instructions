@@ -1,0 +1,104 @@
+name: Check Lab Steps
+on:
+push:
+branches: [ main ]
+paths:
+- '.github/copilot-instructions.md'
+- 'results.md'
+
+permissions:
+issues: write
+contents: read
+
+jobs:
+grade:
+if: github.event.repository.is_template == false
+runs-on: ubuntu-latest
+steps:
+- uses: actions/checkout@v4
+
+  - name: Check .github/copilot-instructions.md (Step 1)
+    id: step1
+    run: |
+      FILE=".github/copilot-instructions.md"
+      if [ ! -f "$FILE" ]; then
+        echo "passed=false" >> $GITHUB_OUTPUT
+        exit 0
+      fi
+      if grep -qi "## Role" "$FILE" && \
+         grep -qi "## Context" "$FILE" && \
+         grep -qi "## Constraints" "$FILE" && \
+         grep -qi "## Output Format" "$FILE"; then
+        echo "passed=true" >> $GITHUB_OUTPUT
+      else
+        echo "passed=false" >> $GITHUB_OUTPUT
+      fi
+
+  - name: Check results.md (Step 2)
+    id: step2
+    run: |
+      FILE="results.md"
+      if [ -f "$FILE" ] && grep -qi "0.1" "$FILE" && grep -qi "1.0" "$FILE"; then
+        echo "passed=true" >> $GITHUB_OUTPUT
+      else
+        echo "passed=false" >> $GITHUB_OUTPUT
+      fi
+
+  - name: Post feedback to Issue
+    uses: actions/github-script@v7
+    with:
+      script: |
+        const issues = await github.rest.issues.listForRepo({
+          owner: context.repo.owner,
+          repo: context.repo.repo,
+          state: 'open'
+        });
+        const issue = issues.data.find(i => i.title.includes('Lab 1: Custom Instructions'));
+        if (!issue) return;
+
+        const s1 = '${{ steps.step1.outputs.passed }}' === 'true';
+        const s2 = '${{ steps.step2.outputs.passed }}' === 'true';
+
+        if (!s1) {
+          await github.rest.issues.createComment({
+            owner: context.repo.owner,
+            repo: context.repo.repo,
+            issue_number: issue.number,
+            body: `### Almost there on Step 1! ⚠️
+
+
+I checked `.github/copilot-instructions.md`, and one or more of the 4 headings is missing. Make sure you include:
+
+`## Role`
+
+`## Context`
+
+`## Constraints`
+
+`## Output Format`}); } else if (s1 && !s2) { await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body:### Step 1 Passed! ✅ Great job!
+Your 4-layer Custom Instructions file looks solid.
+
+Step 2: Test Temperature (`0.1` vs `1.0`)
+
+Open your free Gemini account (or Copilot Chat).
+
+Paste your Custom Instructions and ask the same question twice: once with temperature `0.1` and once with temperature `1.0`.
+
+Create a file called `results.md` in the root of this repo and note:
+
+What changed between `0.1` and `1.0`?
+
+Which temperature would you use for production code/JSON?
+
+Commit and push to `main` to finish the lab!}); } else if (s1 && s2) { await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body:### Lab 1 Complete! 🎉🏆
+You passed both Step 1 (`.github/copilot-instructions.md`) and Step 2 (`results.md` temperature comparison).
+
+You are ready for Lab 2: Skills!`
+});
+await github.rest.issues.update({
+owner: context.repo.owner,
+repo: context.repo.repo,
+issue_number: issue.number,
+state: 'closed'
+});
+}

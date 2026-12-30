@@ -1,3 +1,5 @@
+![Lab 1 Workflow: Launch, Build & Test, Push & Verify](assets/lab1-workflow.png)
+
 Lab 1: Custom Instructions (Cloud After Dark — Week 1)
 
 Welcome! In this interactive, self-paced lab, you will learn how to build 4-layer Custom Instructions (Role, Context, Constraints, Output Format) and apply them using GitHub Copilot / LLM system prompts.

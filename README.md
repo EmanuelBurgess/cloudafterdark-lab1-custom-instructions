@@ -1,23 +1,46 @@
+# Lab 1: Custom Instructions (Cloud After Dark)
+
+Welcome to **Week 1: AI Foundations**! In this hands-on, interactive GitHub lab, you'll build your own AI Assistant Profile using the **4 Building Blocks of a Great Prompt** (Role, Context, Constraints, and Output Format).
+
+GitHub Actions will automatically guide you step by step inside **Issue #1** and check your work every time you commit.
+
+[![Start Lab](https://img.shields.io/badge/Start_Lab-Use_This_Template-025A9C?style=for-the-badge&logo=github)](https://github.com/EmanuelBurgess/cloudafterdark-lab1-custom-instructions/generate)
+
 ![Lab 1 Workflow: Launch, Build & Test, Push & Verify](assets/lab1-workflow.png)
 
-Lab 1: Custom Instructions (Cloud After Dark — Week 1)
+---
 
-Welcome! In this interactive, self-paced lab, you will learn how to build 4-layer Custom Instructions (Role, Context, Constraints, Output Format) and apply them using GitHub Copilot / LLM system prompts.
+## How This Lab Works
 
-How this lab works: When you create a repository from this template, GitHub Actions automatically opens a guided Issue that walks you through each step and checks your work!
+No local Python, Git, or terminal setup is required. Everything runs right in your browser:
 
-What You'll Build
+1. **Launch:** Click the **Start Lab** button above (or the green **Use this template** → **Create a new repository** button).
+   * Name your repo (e.g., `my-lab1-custom-instructions`)
+   * Set visibility to **Public** so you don't use up private GitHub Actions minutes
+   * Click **Create repository**
+2. **Wait ~20–30 seconds** for GitHub Actions to set up your lab.
+3. **Open the `Issues` tab** and click **Issue #1** — your interactive instructions will be waiting there.
+4. **Complete each step** by creating or editing the requested files directly on GitHub and committing to `main`.
+5. **Check your feedback:** Each time you commit, the bot runs automatically and posts a new comment in **Issue #1** telling you whether you passed or what to adjust.
 
-Step 1: Create your .github/copilot-instructions.md file
+---
 
-Step 2: Add the 4 Building Blocks (Role, Context, Constraints, Output Format)
+## What You'll Build
 
-Step 3: Test your instructions & record a Temperature (0.1 vs 1.0) observation in results.md
+* **`.github/copilot-instructions.md`** — Your reusable AI Assistant Profile using the 4 Building Blocks:
+  * **Role:** Who the AI should act as
+  * **Context:** Background, audience, and goals
+  * **Constraints:** Guardrails and what to avoid
+  * **Output Format:** How you want responses structured
+* **`results.md`** — A quick comparison testing the same prompt at **low temperature (`0.1`)** vs. **high temperature (`1.0`)**.
 
-Start the Lab
+---
 
-Click Use this template → Create a new repository.
+## Troubleshooting
 
-Wait ~20 seconds, then click the Issues tab.
+* **Don't see Issue #1 after 30 seconds?**
+  Go to **Settings → Actions → General**, make sure **Read and write permissions** is selected under *Workflow permissions*, click **Save**, then go to the **Actions** tab and run the starter workflow manually.
 
-Follow the instructions from the bot in Issue #1!
+---
+
+**Cloud After Dark** • [cloudafterdark.com](https://www.cloudafterdark.com) • Week 1: AI Foundations

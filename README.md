@@ -37,7 +37,7 @@ No local Python, Git, or terminal setup is required. Everything runs right in yo
 
 ## What You'll Build
 
-* **`.github/copilot-instructions.md`** — Your reusable AI Assistant Profile using the 4 Building Blocks:
+* **`.github/copilot-instructions.md`** — Your reusable AI Assistant Profile using the 4 Building Blocks *(the same profile works as `GEMINI.md` which lives in .gemini/GEMINI.md or `AGENTS.md` in other tools)*: :
   * **Role:** Who the AI should act as
   * **Context:** Background, audience, and goals
   * **Constraints:** Guardrails and what to avoid

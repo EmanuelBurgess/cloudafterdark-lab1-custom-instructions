@@ -15,6 +15,9 @@ GitHub Actions will automatically guide you step by step inside **Issue #1** and
 ![Setting up your lab... wait ~20–30 seconds](assets/setting-up-lab.svg)
 
 [![Open Issues](https://img.shields.io/badge/Open_Issues-Issue_%231-F97316?style=for-the-badge&logo=github)](../../issues)
+
+*(Tip: Only works after you start the lab by clicking "USE THIS TEMPLATE".)*
+
 ---
 
 ## How This Lab Works

@@ -4,7 +4,7 @@ Welcome to **Week 1: AI Foundations**! In this hands-on, interactive GitHub lab,
 
 GitHub Actions will automatically guide you step by step inside **Issue #1** and check your work every time you commit.
 
-[![Start Lab](https://img.shields.io/badge/Start_Lab-Use_This_Template-025A9C?style=for-the-badge&logo=github)](https://github.com/cloudafterdark/lab1-custom-instructions/generate)
+[![Start Lab](https://img.shields.io/badge/Start_Lab-Use_This_Template-025A9C?style=for-the-badge&logo=github)](https://github.com/EmanuelBurgess/cloudafterdark-lab1-custom-instructions/generate)
 
 
 *(Tip: Right-click either button → **Open link in new tab**, or middle-click, to keep these instructions open.)*

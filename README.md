@@ -2,6 +2,17 @@
 
 Welcome to **Week 1: AI Foundations**! In this hands-on, interactive GitHub lab, you'll build your own AI Assistant Profile using the **4 Building Blocks of a Great Prompt** (Role, Context, Constraints, and Output Format).
 
+<details>
+<summary><strong>Quick Overview: Prompt vs. Skill vs. Agent</strong></summary>
+
+| Concept | What it is | Context Scope | Example |
+| :--- | :--- | :--- | :--- |
+| **Prompt** | A one-off request you type right now | Immediate (one turn) | *"Help me plan my next step"* |
+| **Custom Instructions** *(This Lab)* | Persistent rules & persona always loaded in the background | Always on for the repo | `.github/copilot-instructions.md`, `.gemini/GEMINI.md` or `AGENTS.md` |
+| **Skill** | A reusable playbook of steps/templates loaded only when needed | On-demand | `SKILL.md` for creating new labs |
+| **Agent** | An AI worker that uses prompts, instructions, and skills to take actions autonomously | Task-to-completion | Copilot Coding Agent opening a PR |
+</details>
+
 GitHub Actions will automatically guide you step by step inside **Issue #1** and check your work every time you commit.
 
 [![Start Lab](https://img.shields.io/badge/Start_Lab-Use_This_Template-025A9C?style=for-the-badge&logo=github)](https://github.com/EmanuelBurgess/cloudafterdark-lab1-custom-instructions/generate)

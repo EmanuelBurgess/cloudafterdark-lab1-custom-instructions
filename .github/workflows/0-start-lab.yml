@@ -104,9 +104,13 @@ jobs:
               Go to [gemini.google.com](https://gemini.google.com). The easiest way is to **copy and paste** your instructions right above your test prompt in the chat box (no file upload needed). Run it twice using two different modes (e.g., **Fast/Standard** vs. **Thinking**) — *or* add a line telling it *"be strictly literal and concise"* vs. *"be creative and brainstorm freely."*
 
             [![Create results.md](https://img.shields.io/badge/Create_File-results.md-F97316?style=for-the-badge&logo=github)](https://github.com/${owner}/${repo}/new/main?filename=results.md&value=${resultsValue})
-            *(Tip: Right-click → **Open link in new tab**, or middle-click, to keep Issue #1 open.)*
 
-            Save your comparison notes and click **Commit changes...** to \`main\`.
+            1. Click the orange **Create results.md** button above *(Tip: Right-click → **Open link in new tab**, or middle-click, to keep Issue #1 open).*
+            2. Fill in the pre-filled sections:
+               * **Option Used:** Write whether you used Google AI Studio or Gemini Web App.
+               * **Output 1 & Output 2:** Paste the two responses you got back (no need to format them nicely).
+               * **What Changed & Which I Preferred:** Add 2–3 sentences on what differed between the two outputs and which one followed your 4 Building Blocks better.
+            3. Click **Commit changes...** directly to \`main\`.
             > **Next:** Head back to **Issue #1** and wait ~15–20 seconds (refresh if needed) to see your **Lab 1 Complete!** feedback.
 
             Every time you commit, I will automatically check your work and post feedback right here! 🚀
@@ -122,9 +126,5 @@ jobs:
             | :--- | :--- |
             | **GitHub Copilot** | \`.github/copilot-instructions.md\` in your repo |
             | **Gemini CLI** | \`GEMINI.md\` in your repo (or \`~/.gemini/GEMINI.md\` globally) |
-            | **Gemini Web App** | **Copy and paste your instructions.md file is the easiest way** or  **Customize → Skills** (type \`/\` in chat to invoke) or **Settings → Instructions for Gemini** |
-            | **Google AI Studio** | **System Instructions** box at the top of the prompt |
-            | **Cross-tool standard** | \`AGENTS.md\` in your repo root |
-
-            </details>`
-            });
+            | **Gemini Web App** | **Customize → Skills** (type \`/\` in chat to invoke) or **Settings → Instructions for Gemini** |
+            | **Google AI Studio** | **System Instructions

@@ -1,60 +1,53 @@
-name: Step 0 - Start Lab
+name: Start Lab 1
 on:
-push:
-branches: [ main ]
+  push:
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
-issues: write
-contents: read
+  issues: write
+  contents: read
 
 jobs:
-start_lab:
-# Only run on student repos created from the template
-if: github.event.repository.is_template == false
-runs-on: ubuntu-latest
-steps:
-- name: Check if lab issue already exists
-id: check
-uses: actions/github-script@v7
-with:
-script: |
-const issues = await github.rest.issues.listForRepo({
-owner: context.repo.owner,
-repo: context.repo.repo,
-state: 'open'
-});
-const exists = issues.data.some(i => i.title.includes('Lab 1: Custom Instructions'));
-return exists;
+  start:
+    if: github.event.repository.is_template == false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Welcome Issue #1
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const issues = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'all',
+            });
 
-  - name: Open guided Issue #1
-    if: steps.check.outputs.result == 'false'
-    uses: actions/github-script@v7
-    with:
-      script: |
-        await github.rest.issues.create({
-          owner: context.repo.owner,
-          repo: context.repo.repo,
-          title: 'Lab 1: Custom Instructions — Guided Walkthrough',
-          body: `## Welcome to Cloud After Dark — Lab 1! 🎉
+            if (issues.data.length > 0) {
+              console.log('Issue already exists, skipping.');
+              return;
+            }
 
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: 'Lab 1: Create Your AI Assistant Profile',
+              body: `## Welcome to Week 1, Lab 1! 👋
 
-In this lab, you'll build a reusable 4-layer Custom Instructions profile right inside your repo.
+            Follow these two steps right here in your browser:
 
-Step 1: Create your Custom Instructions file
+            ### Step 1: Create \`.github/copilot-instructions.md\`
+            1. Click **Add file** → **Create new file** on the main page of your repo.
+            2. Name it \`.github/copilot-instructions.md\`.
+            3. Add your AI Assistant Profile using these **4 Building Blocks**:
+               - \`## Role\`
+               - \`## Context\`
+               - \`## Constraints\`
+               - \`## Output Format\`
+            4. Click **Commit changes...** directly to \`main\`.
 
-Create a new file at `.github/copilot-instructions.md`.
+            ### Step 2: Create \`results.md\`
+            Test the same prompt in Gemini at **low temperature (\`0.1\`)** vs. **high temperature (\`1.0\`)**, then save your notes in a new file called \`results.md\`.
 
-Add the 4 Building Blocks as headings:
-
-`## Role`
-
-`## Context`
-
-`## Constraints`
-
-`## Output Format`
-
-Commit and push to `main`.
-
-I'll automatically check your file and post Step 2 right here in the comments! 🤖`
-});
+            Every time you commit, I will automatically check your work and post feedback right here! 🚀`
+            });

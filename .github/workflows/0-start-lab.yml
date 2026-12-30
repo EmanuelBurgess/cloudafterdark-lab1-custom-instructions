@@ -13,7 +13,7 @@ jobs:
     if: github.event.repository.is_template == false
     runs-on: ubuntu-latest
     steps:
-      - name: Create Welcome Issue #1
+      - name: Create Welcome Issue
         uses: actions/github-script@v7
         with:
           script: |
@@ -54,14 +54,14 @@ jobs:
 
             Fill in these **4 Building Blocks** inside the file:
 
-            * **\`## Role\`** — Who the AI should act as (its job title, expertise, and tone).
-              * *Example:* "You are a senior Python engineer and patient mentor who explains concepts clearly to beginners."
-            * **\`## Context\`** — Background details the AI needs to give relevant answers (your project, audience, tech stack, or goal).
-              * *Example:* "I am building a small web app using Python and FastAPI for non-technical team members."
-            * **\`## Constraints\`** — Guardrails, rules, and things the AI should **not** do.
-              * *Example:* "Avoid jargon. Do not suggest paid tools. Keep code examples under 25 lines and never skip error handling."
-            * **\`## Output Format\`** — Exactly how you want the response structured.
-              * *Example:* "Start with a 1-sentence summary, then provide bulleted steps, and end with a single code block."
+            - **\`## Role\`** — Who the AI should act as (its job title, expertise, and tone).
+              - *Example:* "You are a senior Python engineer and patient mentor who explains concepts clearly to beginners."
+            - **\`## Context\`** — Background details the AI needs to give relevant answers (your project, audience, tech stack, or goal).
+              - *Example:* "I am building a small web app using Python and FastAPI for non-technical team members."
+            - **\`## Constraints\`** — Guardrails, rules, and things the AI should **not** do.
+              - *Example:* "Avoid jargon. Do not suggest paid tools. Keep code examples under 25 lines and never skip error handling."
+            - **\`## Output Format\`** — Exactly how you want the response structured.
+              - *Example:* "Start with a 1-sentence summary, then provide bulleted steps, and end with a single code block."
 
             Then click **Commit changes...** directly to \`main\`.
             > **Next:** Head back to the **Issues** tab → **Issue #1** and wait ~15–20 seconds (refresh if needed) to see your automated feedback before starting Step 2.
@@ -98,18 +98,18 @@ jobs:
 
             Pick **whichever option works best for you**:
 
-            * **Option A — Google AI Studio (Recommended, free, no API key needed):**
+            - **Option A — Google AI Studio (Recommended, free, no API key needed):**
               Go to [aistudio.google.com](https://aistudio.google.com) with a personal Google account, paste your instructions into the **System Instructions** box, and run your prompt at **Temperature \`0.1\`** vs. **Temperature \`1.0\`**.
-            * **Option B — Gemini Web App (No AI Studio required):**
+            - **Option B — Gemini Web App (No AI Studio required):**
               Go to [gemini.google.com](https://gemini.google.com). The easiest way is to **copy and paste** your instructions right above your test prompt in the chat box (no file upload needed). Run it twice using two different modes (e.g., **Fast/Standard** vs. **Thinking**) — *or* add a line telling it *"be strictly literal and concise"* vs. *"be creative and brainstorm freely."*
 
             [![Create results.md](https://img.shields.io/badge/Create_File-results.md-F97316?style=for-the-badge&logo=github)](https://github.com/${owner}/${repo}/new/main?filename=results.md&value=${resultsValue})
 
             1. Click the orange **Create results.md** button above *(Tip: Right-click → **Open link in new tab**, or middle-click, to keep Issue #1 open).*
             2. Fill in the pre-filled sections:
-               * **Option Used:** Write whether you used Google AI Studio or Gemini Web App.
-               * **Output 1 & Output 2:** Paste the two responses you got back (no need to format them nicely).
-               * **What Changed & Which I Preferred:** Add 2–3 sentences on what differed between the two outputs and which one followed your 4 Building Blocks better.
+              - **Option Used:** Write whether you used Google AI Studio or Gemini Web App.
+              - **Output 1 & Output 2:** Paste the two responses you got back (no need to format them nicely).
+              - **What Changed & Which I Preferred:** Add 2–3 sentences on what differed between the two outputs and which one followed your 4 Building Blocks better.
             3. Click **Commit changes...** directly to \`main\`.
             > **Next:** Head back to **Issue #1** and wait ~15–20 seconds (refresh if needed) to see your **Lab 1 Complete!** feedback.
 
@@ -127,4 +127,8 @@ jobs:
             | **GitHub Copilot** | \`.github/copilot-instructions.md\` in your repo |
             | **Gemini CLI** | \`GEMINI.md\` in your repo (or \`~/.gemini/GEMINI.md\` globally) |
             | **Gemini Web App** | **Customize → Skills** (type \`/\` in chat to invoke) or **Settings → Instructions for Gemini** |
-            | **Google AI Studio** | **System Instructions
+            | **Google AI Studio** | **System Instructions** box |
+            | **Cross-tool (Codex, Copilot, Cursor, etc.)** | \`AGENTS.md\` in your repo root |
+            </details>
+            `
+            });
